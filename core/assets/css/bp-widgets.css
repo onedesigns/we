@@ -1,0 +1,17 @@
+.widget[id*="enlightenment_bp_profile_widget"] fieldset {
+	padding: 10px;
+	margin-bottom: 1em;
+	border: 1px solid #e5e5e5;
+}
+
+.widget[id*="enlightenment_bp_profile_widget"] legend {
+	padding: 0 5px;
+}
+
+.widget[id*="enlightenment_bp_profile_widget"] fieldset legend + p {
+	margin-top: 0;
+}
+
+.widget[id*="enlightenment_rtmedia_latest_photos_widget"] input[type="number"] {
+	max-width: 30%;
+}

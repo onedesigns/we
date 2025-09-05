@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>We</title>
+<link rel="stylesheet" href="http://localhost/graceunderpressure/wp-content/plugins/jetpack/css/jetpack.css" />
+<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Merriweather+Sans:300,400,700|PT+Serif:400,400italic,700&#038;subset=latin" />
+<link rel="stylesheet" href="https://cdn.rawgit.com/twbs/bootstrap/v4-dev/dist/css/bootstrap.css">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="http://localhost/enlightenment/wp-content/themes/enlightenment/core/css/flexslider.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="http://localhost/enlightenment/wp-includes/js/mediaelement/mediaelementplayer.min.css" />
+<link rel="stylesheet" href="http://localhost/enlightenment/wp-includes/js/mediaelement/wp-mediaelement.css" />
+</head>
+
+<body class="archive post-type-archive post-type-archive-tribe_events">
+<div id="page" class="hfeed site">
+	<a class="skip-link screen-reader-text sr-only sr-only-focusable" href="#content">Skip to content</a>
+	
+	<header id="masthead" class="site-header navbar navbar-light bg-faded navbar-fixed-top" role="banner">
+		<div class="container">
+			<div class="site-branding">
+				<button class="menu-toggle navbar-toggler pull-right hidden-sm-up" type="button" data-toggle="collapse" data-target="#site-navigation">
+					<span class="screen-reader-text sr-only">Primary Menu</span>
+					&#9776;
+				</button>
+				
+				<a class="navbar-brand" href="./" rel="home">We</a>
+				
+				<span class="site-description">It's about us!</span>
+			</div><!-- .site-branding -->
+			
+			<form role="search" method="get" id="searchform" class="search-form" action="">
+				<div class="input-group">
+					<input class="form-control" type="text" value="" placeholder="Type and press enter to search &#8230;" name="s" id="s">
+					
+					<span class="input-group-btn">
+						<button class="btn btn-secondary" type="submit" id="searchsubmit"><i class="fa fa-search"></i><span class="sr-only">Search</span></button>
+					</span>
+				</div>
+			</form>
+			
+			<nav id="social-navigation" class="social-navigation" role="navigation">
+				<ul class="menu nav pull-left">
+					<li class="menu-item nav-item"><a class="nav-link" href="https://facebook.com/">Facebook</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://twitter.com/">Twitter</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://instagram.com/">Instagram</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://soundcloud.com/">Soundcloud</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://vimeo.com/">Vimeo</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://last.fm/">Last FM</a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="https://spotify.com/">Spotify</a></li>
+				</ul>
+			</nav>
+			
+			<nav class="header-account-login">
+				<ul class="menu nav pull-right">
+					<li class="dropdown">
+						<a class="dropdown-toggle" href="#">
+							<img class="avatar" src="https://s3.amazonaws.com/uifaces/faces/twitter/geeftvorm/73.jpg" />
+							Erika Geeftvorm</a>
+					</li>
+				</ul>
+			</nav>
+			
+			<nav id="secondary-navigation" class="secondary-navigation" role="navigation">
+				<ul class="menu nav pull-right">
+					<li class="menu-item nav-item"><a class="nav-link" href="#"><i class="fa fa-users"></i></a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="#"><i class="fa fa-comments-o"></i></a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="#"><i class="fa fa-globe"></i></a></li>
+					<li class="menu-item nav-item"><a class="nav-link" href="#"><i class="fa fa-ellipsis-h"></i></a></li>
+				</ul>
+			</nav>
+		</div>
+	</header><!-- #masthead -->
+	
+	<div id="content" class="site-content">
+	
+		<div id="primary" class="content-area">
+			<main id="main" class="site-main tribe-events-list" role="main">
+			
+				<header class="page-header">
+					<div class="background-parallax-container">
+						<div class="background-parallax" style="background-image: url(http://newenvisionfilmsme.leadersme.com/wp-content/uploads/2015/03/candid-event-photography.jpg);"></div>
+					</div>
+					
+					<div class="container">
+						<h1 class="page-title tribe-events-page-title">Events for November 2015</h1>
+						
+						<div class="tribe-bar-filters">
+							<div class="tribe-bar-filters-inner tribe-clearfix">
+								<div class="tribe-bar-date-filter">
+									<div id="tribe-bar-dates">
+										<label class="label-tribe-bar-date" for="tribe-bar-date">Events From</label>
+										<input type="text" name="tribe-bar-date" style="position: relative;" id="tribe-bar-date" value="" placeholder="Date">
+									</div>
+								</div>
+								
+								<div class="tribe-bar-search-filter">
+									<label class="label-tribe-bar-search" for="tribe-bar-search">Search</label>
+									<input type="text" name="tribe-bar-search" id="tribe-bar-search" value="" placeholder="Search">
+								</div>
+								
+								<div class="tribe-bar-geoloc-filter">
+									<label class="label-tribe-bar-geoloc" for="tribe-bar-geoloc">Near</label>
+									<input type="hidden" name="tribe-bar-geoloc-lat" id="tribe-bar-geoloc-lat" value="">
+									<input type="hidden" name="tribe-bar-geoloc-lng" id="tribe-bar-geoloc-lng" value="">
+									<input type="text" name="tribe-bar-geoloc" id="tribe-bar-geoloc" value="" placeholder="Location">
+									<div id="tribe-geo-options" style="display: none;"><div id="tribe-geo-links"></div></div>
+								</div>
+								
+								<div class="tribe-bar-submit">
+									<input class="tribe-events-button tribe-no-param" type="submit" name="submit-bar" value="Find Events">
+								</div><!-- .tribe-bar-submit -->
+							</div><!-- .tribe-bar-filters-inner -->
+						</div>
+						
+						<nav id="blog-navigation" class="blog-navigation" role="navigation">
+							<ul class="menu nav">
+								<li class="menu-item nav-item current-menu-item active dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Day</a>
+								</li>
+								<li class="menu-item nav-item dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Event Category</a>
+								</li>
+								<li class="menu-item nav-item dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Organizers</a>
+								</li>
+								<li class="menu-item nav-item dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Tags</a>
+								</li>
+								<li class="menu-item nav-item dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Time</a>
+								</li>
+								<li class="menu-item nav-item dropdown">
+									<a class="nav-link dropdown-toggle" href="#">Venues</a>
+								</li>
+							</ul>
+						</nav><!-- #blog-navigation -->
+					</div>
+				</header>
+				
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12">
+							<div class="tribe-events-grid hfeed vcalendar clearfix"><div class="tribe-grid-header clearfix"><div class="column first"> <span class="tribe-events-visuallyhidden">Hours</span></div><div class="tribe-grid-content-wrap"><div title="2015-11-01" class="column column tribe-week-day-header-0 "> <a href="http://wpshindig.com/events/2015-11-01/" rel="bookmark"><span data-full-date="Sun 1st">Sun 1st</span></span></a></div><div title="2015-11-02" class="column column tribe-week-day-header-1 tribe-week-today"> <a href="http://wpshindig.com/events/2015-11-02/" rel="bookmark"><span data-full-date="Mon 2nd">Mon 2nd</span></span></a></div><div title="2015-11-03" class="column column tribe-week-day-header-2 "> <a href="http://wpshindig.com/events/2015-11-03/" rel="bookmark"><span data-full-date="Tue 3rd">Tue 3rd</span></span></a></div><div title="2015-11-04" class="column column tribe-week-day-header-3 "> <a href="http://wpshindig.com/events/2015-11-04/" rel="bookmark"><span data-full-date="Wed 4th">Wed 4th</span></span></a></div><div title="2015-11-05" class="column column tribe-week-day-header-4 "> <a href="http://wpshindig.com/events/2015-11-05/" rel="bookmark"><span data-full-date="Thu 5th">Thu 5th</span></span></a></div><div title="2015-11-06" class="column column tribe-week-day-header-5 "> <a href="http://wpshindig.com/events/2015-11-06/" rel="bookmark"><span data-full-date="Fri 6th">Fri 6th</span></span></a></div><div title="2015-11-07" class="column column tribe-week-day-header-6 "> <a href="http://wpshindig.com/events/2015-11-07/" rel="bookmark"><span data-full-date="Sat 7th">Sat 7th</span></span></a></div></div></div><div class="tribe-grid-allday clearfix"><div class="column first"> <span>All Day</span></div><div class="tribe-grid-content-wrap"><div title="2015-11-01" class="tribe-events-mobile-day column tribe-events-day-column-0 tribe-events-past tribe-events-has-events"><div id="tribe-events-event-29342" data-hour="all-day" class="hentry vevent type-tribe_events post-29342 tribe-clearfix tribe-events-category-wordcamps tribe-events-venue-29396 tribe-events-organizer-29392 tribe-events-organizer-29393 tribe-events-organizer-29394 tribe-events-organizer-29395 tribe-dayspan3 tribe-events-week-allday-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29342,"title":"WordCamp NYC","permalink":"http://wpshindig.com/event/wordcamp-nyc/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-11.25.10-AM-300x84.png","dateDisplay":"October 30 - November 1","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-11.25.10-AM-90x25.png","excerpt":"Itu2019s official, folks. Get ready for WordCamp New York City!nThis year, weu2019re back atu00a0the New York Marriott at the Brooklyn Bridge in downtown Brooklyn. Last yearu2019s attendees can attest to&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29342 tribe-clearfix tribe-events-category-wordcamps tribe-events-venue-29396 tribe-events-organizer-29392 tribe-events-organizer-29393 tribe-events-organizer-29394 tribe-events-organizer-29395 tribe-dayspan3 tribe-events-week-allday-single","startTime":"October 30","endTime":"November 1"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/wordcamp-nyc/" class="url" rel="bookmark">WordCamp NYC</a></h3></div></div><div title="2015-11-02" class="tribe-events-mobile-day column tribe-events-day-column-1 tribe-week-today tribe-events-has-events"><div id="tribe-events-event-30415" data-hour="all-day" class="hentry vevent type-tribe_events post-30415 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-30417 tribe-events-organizer-30413 tribe-dayspan2 tribe-events-week-allday-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30415,"title":"Future of Web Design","permalink":"http://wpshindig.com/event/future-of-web-design-2/","imageSrc":"http://wpshindig.com/content/uploads/2015/08/e4da3b7fbbce2345d7772b0674a318d5.jpeg","dateDisplay":"November 2 - November 3","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/08/e4da3b7fbbce2345d7772b0674a318d5-90x90.jpeg","excerpt":"Future of Web Design, New York is back for it&amp;#8217;s 9th year in the city! It&amp;#8217;s THE event for web designers and developers who want to be on top of&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30415 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-30417 tribe-events-organizer-30413 tribe-dayspan2 tribe-events-week-allday-single","startTime":"November 2","endTime":"November 3"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/future-of-web-design-2/" class="url" rel="bookmark">Future of Web Design</a></h3></div></div><div title="2015-11-03" class="tribe-events-mobile-day column tribe-events-day-column-2 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-30415" data-hour="all-day" class="hentry vevent type-tribe_events post-30415 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-30417 tribe-events-organizer-30413 tribe-dayspan2 tribe-events-week-allday-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30415,"title":"Future of Web Design","permalink":"http://wpshindig.com/event/future-of-web-design-2/","imageSrc":"http://wpshindig.com/content/uploads/2015/08/e4da3b7fbbce2345d7772b0674a318d5.jpeg","dateDisplay":"November 2 - November 3","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/08/e4da3b7fbbce2345d7772b0674a318d5-90x90.jpeg","excerpt":"Future of Web Design, New York is back for it&amp;#8217;s 9th year in the city! It&amp;#8217;s THE event for web designers and developers who want to be on top of&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30415 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-30417 tribe-events-organizer-30413 tribe-dayspan2 tribe-events-week-allday-single","startTime":"November 2","endTime":"November 3"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/future-of-web-design-2/" class="url" rel="bookmark">Future of Web Design</a></h3></div></div><div title="2015-11-04" class="tribe-events-mobile-day column tribe-events-day-column-3 tribe-events-future tribe-events-has-events"><div class="tribe-event-placeholder " data-event-id="">&nbsp;</div></div><div title="2015-11-05" class="tribe-events-mobile-day column tribe-events-day-column-4 tribe-events-future tribe-events-has-events"><div class="tribe-event-placeholder " data-event-id="">&nbsp;</div></div><div title="2015-11-06" class="tribe-events-mobile-day column tribe-events-day-column-5 tribe-events-future tribe-events-has-events"><div class="tribe-event-placeholder " data-event-id="">&nbsp;</div></div><div title="2015-11-07" class="tribe-events-mobile-day column tribe-events-day-column-6 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-30823" data-hour="all-day" class="hentry vevent type-tribe_events post-30823 tribe-clearfix tribe-events-category-wordcamps tribe-events-venue-30825 tribe-events-organizer-0 tribe-dayspan1 tribe-events-week-allday-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30823,"title":"WordCamp Sacramento","permalink":"http://wpshindig.com/event/wordcamp-sacramento/","imageSrc":"http://wpshindig.com/content/uploads/2015/09/Screen-Shot-2015-09-11-at-3.27.10-PM-300x143.png","dateDisplay":"November 7","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/09/Screen-Shot-2015-09-11-at-3.27.10-PM-90x43.png","excerpt":"If youu2019re thinking of attending WordCamp Sacramento, you may be wondering what to expect. Though each WordCamp is different (based on the organizers, speakers, and attendees of each event), there&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30823 tribe-clearfix tribe-events-category-wordcamps tribe-events-venue-30825 tribe-events-organizer-0 tribe-dayspan1 tribe-events-week-allday-single","startTime":"November 7","endTime":"November 7"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/wordcamp-sacramento/" class="url" rel="bookmark">WordCamp Sacramento</a></h3></div></div></div></div><div class="tribe-week-grid-wrapper tribe-scroller"><div class="scroller-content"><div class="tribe-week-grid-outer-wrap tribe-clearfix"><div class="tribe-week-grid-inner-wrap"><div class="tribe-week-grid-block" data-hour="0"><div></div></div><div class="tribe-week-grid-block" data-hour="1"><div></div></div><div class="tribe-week-grid-block" data-hour="2"><div></div></div><div class="tribe-week-grid-block" data-hour="3"><div></div></div><div class="tribe-week-grid-block" data-hour="4"><div></div></div><div class="tribe-week-grid-block" data-hour="5"><div></div></div><div class="tribe-week-grid-block" data-hour="6"><div></div></div><div class="tribe-week-grid-block" data-hour="7"><div></div></div><div class="tribe-week-grid-block" data-hour="8"><div></div></div><div class="tribe-week-grid-block" data-hour="9"><div></div></div><div class="tribe-week-grid-block" data-hour="10"><div></div></div><div class="tribe-week-grid-block" data-hour="11"><div></div></div><div class="tribe-week-grid-block" data-hour="12"><div></div></div><div class="tribe-week-grid-block" data-hour="13"><div></div></div><div class="tribe-week-grid-block" data-hour="14"><div></div></div><div class="tribe-week-grid-block" data-hour="15"><div></div></div><div class="tribe-week-grid-block" data-hour="16"><div></div></div><div class="tribe-week-grid-block" data-hour="17"><div></div></div><div class="tribe-week-grid-block" data-hour="18"><div></div></div><div class="tribe-week-grid-block" data-hour="19"><div></div></div><div class="tribe-week-grid-block" data-hour="20"><div></div></div><div class="tribe-week-grid-block" data-hour="21"><div></div></div><div class="tribe-week-grid-block" data-hour="22"><div></div></div><div class="tribe-week-grid-block" data-hour="23"><div></div></div></div></div><div class="tribe-grid-body clearfix"><div class="column tribe-week-grid-hours"><div class="time-row-12AM">12:00 am</div><div class="time-row-1AM">1:00 am</div><div class="time-row-2AM">2:00 am</div><div class="time-row-3AM">3:00 am</div><div class="time-row-4AM">4:00 am</div><div class="time-row-5AM">5:00 am</div><div class="time-row-6AM">6:00 am</div><div class="time-row-7AM">7:00 am</div><div class="time-row-8AM">8:00 am</div><div class="time-row-9AM">9:00 am</div><div class="time-row-10AM">10:00 am</div><div class="time-row-11AM">11:00 am</div><div class="time-row-12PM">12:00 pm</div><div class="time-row-1PM">1:00 pm</div><div class="time-row-2PM">2:00 pm</div><div class="time-row-3PM">3:00 pm</div><div class="time-row-4PM">4:00 pm</div><div class="time-row-5PM">5:00 pm</div><div class="time-row-6PM">6:00 pm</div><div class="time-row-7PM">7:00 pm</div><div class="time-row-8PM">8:00 pm</div><div class="time-row-9PM">9:00 pm</div><div class="time-row-10PM">10:00 pm</div><div class="time-row-11PM">11:00 pm</div></div><div class="tribe-grid-content-wrap"><div title="2015-11-01" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-0 tribe-events-past tribe-events-has-events"><div id="tribe-events-event-29965" data-duration="300" data-hour="12" data-min="00" class="hentry vevent type-tribe_events post-29965 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29952 tribe-events-organizer-29951 tribe-dayspan1 tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29965,"title":"Toronto Coffee &amp; Code","permalink":"http://wpshindig.com/event/coffee-code-2/2015-11-01/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/break-791434_640-300x200.jpg","dateDisplay":"November 1 @ 12:00 pm - 5:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/break-791434_640-90x60.jpg","excerpt":"Veterans of the group know what&amp;#8217;s-what. However, if you&amp;#8217;re new, follow these simple rules:n1) Show up at ANY time between 10 AM and 3 PM and for ANY length of&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29965 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29952 tribe-events-organizer-29951 tribe-dayspan1 tribe-events-week-hourly-single","startTime":"November 1 @ 12:00 pm","endTime":"November 1 @ 5:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/coffee-code-2/2015-11-01/" class="url" rel="bookmark">Toronto Coffee & Code</a></h3></div></div><div title="2015-11-02" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-1 tribe-week-today tribe-events-has-events"><div id="tribe-events-event-30287" data-duration="180" data-hour="19" data-min="00" class="hentry vevent type-tribe_events post-30287 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-29488 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30287,"title":"Paramatta WordPress Meetup","permalink":"http://wpshindig.com/event/paramatta-wordpress-meetup/2015-11-02/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/meetup2-300x200.jpg","dateDisplay":"November 2 @ 7:00 pm - 10:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/meetup2-90x60.jpg","excerpt":"Just like WordPress, this group will always be FREE.nThe WordPress Sydney Meetup is for any WordPress user from new to experienced to get together and discuss all things WordPress.nWe know&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30287 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-29488 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 2 @ 7:00 pm","endTime":"November 2 @ 10:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/paramatta-wordpress-meetup/2015-11-02/" class="url" rel="bookmark">Paramatta WordPress Meetup</a></h3></div><div id="tribe-events-event-30063" data-duration="120" data-hour="19" data-min="30" class="hentry vevent type-tribe_events post-30063 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30061 tribe-events-organizer-30060 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30063,"title":"OpenHack Monthly Meetup","permalink":"http://wpshindig.com/event/openhack-monthly-meetup/2015-11-02/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/picture5-300x200.jpg","dateDisplay":"November 2 @ 7:30 pm - 9:30 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/picture5-90x60.jpg","excerpt":"OpenHack Londonu2019s purpose is to offer a space where people of any skill level and interest can get together to develop and design.nBring any project you want to work on.&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30063 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30061 tribe-events-organizer-30060 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 2 @ 7:30 pm","endTime":"November 2 @ 9:30 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/openhack-monthly-meetup/2015-11-02/" class="url" rel="bookmark">OpenHack Monthly Meetup</a></h3></div><div id="tribe-events-event-30276" data-duration="90" data-hour="19" data-min="30" class="hentry vevent type-tribe_events post-30276 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-1587 tribe-events-organizer-30273 tribe-dayspan1 tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30276,"title":"St Louis WordPress Developers Meetup","permalink":"http://wpshindig.com/event/st-louis-wordpress-developers-meetup/2015-11-02/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/wordpressmeetup5-300x200.jpg","dateDisplay":"November 2 @ 7:30 pm - 9:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/wordpressmeetup5-90x60.jpg","excerpt":"This group is for anyone interested in building sites on WordPress, the most popular content management system (CMS) in the world. We&amp;#8217;ll discuss everything from customizing themes, adding plugins to&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30276 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-1587 tribe-events-organizer-30273 tribe-dayspan1 tribe-events-week-hourly-single","startTime":"November 2 @ 7:30 pm","endTime":"November 2 @ 9:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/st-louis-wordpress-developers-meetup/2015-11-02/" class="url" rel="bookmark">St Louis WordPress Developers Meetup</a></h3></div><div id="tribe-events-event-30012" data-duration="90" data-hour="21" data-min="00" class="hentry vevent type-tribe_events post-30012 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30006 tribe-events-organizer-30005 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30012,"title":"JS Study Group: Algorithms","permalink":"http://wpshindig.com/event/js-study-group-algorithms/2015-11-02/","imageSrc":"","dateDisplay":"November 2 @ 9:00 pm - 10:30 pm","imageTooltipSrc":"","excerpt":"Every other week we will be getting together to solve one large or a series of small algorithm puzzles in pairs or small groups. This is a highly interactive and&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30012 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30006 tribe-events-organizer-30005 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 2 @ 9:00 pm","endTime":"November 2 @ 10:30 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/js-study-group-algorithms/2015-11-02/" class="url" rel="bookmark">JS Study Group: Algorithms</a></h3></div></div><div title="2015-11-03" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-2 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-29774" data-duration="90" data-hour="8" data-min="30" class="hentry vevent type-tribe_events post-29774 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29761 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29774,"title":"Creative Code &amp; Coffee: Morning Hack","permalink":"http://wpshindig.com/event/creative-code-coffee-morning-hack/2015-11-03/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/meetup1-300x200.jpg","dateDisplay":"November 3 @ 8:30 am - 10:00 am","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/meetup1-90x60.jpg","excerpt":"Drop in and say hello, write some code, show off your projects, chat about the weather.","categoryClasses":"hentry vevent type-tribe_events post-29774 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29761 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 3 @ 8:30 am","endTime":"November 3 @ 10:00 am"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/creative-code-coffee-morning-hack/2015-11-03/" class="url" rel="bookmark">Creative Code & Coffee: Morning Hack</a></h3></div><div id="tribe-events-event-29721" data-duration="150" data-hour="20" data-min="00" class="hentry vevent type-tribe_events post-29721 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29708 tribe-events-organizer-29707 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29721,"title":"Cambridge Weekly Hack Night","permalink":"http://wpshindig.com/event/weekly-hack-night/2015-11-03/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/hacknight1-300x178.jpg","dateDisplay":"November 3 @ 8:00 pm - 10:30 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/hacknight1-90x53.jpg","excerpt":"Our weekly work session will be at the Cambridge Innovation Center in Kendall Square, on the FOURTH FLOOR, in the CAFE. These Hack Nights are our time to meet in&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29721 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29708 tribe-events-organizer-29707 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 3 @ 8:00 pm","endTime":"November 3 @ 10:30 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/weekly-hack-night/2015-11-03/" class="url" rel="bookmark">Cambridge Weekly Hack Night</a></h3></div><div id="tribe-events-event-30077" data-duration="90" data-hour="20" data-min="30" class="hentry vevent type-tribe_events post-30077 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-30074 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30077,"title":"Barcelona WordPress Meetup","permalink":"http://wpshindig.com/event/barcelona-wordpress-meetup/2015-11-03/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-4.27.46-PM-300x107.png","dateDisplay":"November 3 @ 8:30 pm - 10:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-4.27.46-PM-90x32.png","excerpt":"If you are interested in web design and promoting yourself or your business online then WordPress is an essential tool to learn!nThe Barcelona WordPress English Meetup, is dedicated to teaching&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30077 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-30074 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 3 @ 8:30 pm","endTime":"November 3 @ 10:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/barcelona-wordpress-meetup/2015-11-03/" class="url" rel="bookmark">Barcelona WordPress Meetup</a></h3></div></div><div title="2015-11-04" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-3 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-29659" data-duration="150" data-hour="19" data-min="30" class="hentry vevent type-tribe_events post-29659 tribe-clearfix tribe-events-category-learning tribe-events-venue-29645 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29659,"title":"Women&#039;s Javascript Study Group","permalink":"http://wpshindig.com/event/womens-javascript-study-group/2015-11-04/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/Wiki_Womens_Edit-a-thon-1-300x145.jpg","dateDisplay":"November 4 @ 7:30 pm - 10:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/Wiki_Womens_Edit-a-thon-1-90x43.jpg","excerpt":"OverviewnWe&amp;#8217;re a group of women who want to learn JavaScript together. We welcome people of all levels, but beginners are especially encouraged. You move at your own pace in this&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29659 tribe-clearfix tribe-events-category-learning tribe-events-venue-29645 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 4 @ 7:30 pm","endTime":"November 4 @ 10:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/womens-javascript-study-group/2015-11-04/" class="url" rel="bookmark">Women's Javascript Study Group</a></h3></div><div id="tribe-events-event-30196" data-duration="180" data-hour="20" data-min="00" class="hentry vevent type-tribe_events post-30196 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30183 tribe-events-organizer-30182 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30196,"title":"CodeforCuritiba Hack Night","permalink":"http://wpshindig.com/event/codeforcuritiba-hack-night/2015-11-04/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/8600041647_bfdacecac7_o-300x224.jpg","dateDisplay":"November 4 @ 8:00 pm - 11:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/8600041647_bfdacecac7_o-90x67.jpg","excerpt":"Come join developers, designers, nerds, data geeks, leaders, and idea-makers who volunteer to help government and civic organizations adopt open web technologies for Brazil. We are technology and civic activists&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30196 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-30183 tribe-events-organizer-30182 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 4 @ 8:00 pm","endTime":"November 4 @ 11:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/codeforcuritiba-hack-night/2015-11-04/" class="url" rel="bookmark">CodeforCuritiba Hack Night</a></h3></div><div id="tribe-events-event-30248" data-duration="0" data-hour="20" data-min="00" class="hentry vevent type-tribe_events post-30248 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-30245 tribe-events-organizer-0 tribe-dayspan1 tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":30248,"title":"Winnepeg WordPress Meetup","permalink":"http://wpshindig.com/event/winnepeg-wordpress-meetup/2015-11-04/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/wordpressmeetup3-300x225.jpg","dateDisplay":"November 4 @ 8:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/wordpressmeetup3-90x68.jpg","excerpt":"Howdy! The goal of The Winnipeg WordPress Meetup Group is to bring together anyone interested in WordPress, whether youu2019re a designer, developer or end-user. The plan is to keep Meetups&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-30248 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-30245 tribe-events-organizer-0 tribe-dayspan1 tribe-events-week-hourly-single","startTime":"November 4 @ 8:00 pm","endTime":"November 4 @ 8:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/winnepeg-wordpress-meetup/2015-11-04/" class="url" rel="bookmark">Winnepeg WordPress Meetup</a></h3></div></div><div title="2015-11-05" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-4 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-29829" data-duration="120" data-hour="13" data-min="00" class="hentry vevent type-tribe_events post-29829 tribe-clearfix tribe-events-category-learning tribe-events-category-tech-meetups tribe-events-venue-29815 tribe-events-organizer-29814 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29829,"title":"Code &amp; Coffee: Code, Learn, Share","permalink":"http://wpshindig.com/event/code-coffee-code-learn-share/2015-11-05/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/12547099783_8c2d69c52a_o-300x205.jpg","dateDisplay":"November 5 @ 1:00 pm - 3:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/12547099783_8c2d69c52a_o-90x62.jpg","excerpt":"The premise is: write code together, or at the very least, show each other code. We&amp;#8217;ll try to keep the catch up at the beginning of the sessions to a&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29829 tribe-clearfix tribe-events-category-learning tribe-events-category-tech-meetups tribe-events-venue-29815 tribe-events-organizer-29814 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 5 @ 1:00 pm","endTime":"November 5 @ 3:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/code-coffee-code-learn-share/2015-11-05/" class="url" rel="bookmark">Code & Coffee: Code, Learn, Share</a></h3></div><div id="tribe-events-event-29911" data-duration="180" data-hour="16" data-min="00" class="hentry vevent type-tribe_events post-29911 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29897 tribe-events-organizer-29896 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29911,"title":"Toronto Coffee &amp; Code","permalink":"http://wpshindig.com/event/coffee-code/2015-11-05/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/picture6-300x199.jpg","dateDisplay":"November 5 @ 4:00 pm - 7:00 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/picture6-90x60.jpg","excerpt":"Starting a new thing!! : Coffee &amp;amp; Code &amp;amp;#8211; in the late week! Previously we had a Wednesday meet-up, and it was decided to be too close to Tuesday. Through&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29911 tribe-clearfix tribe-events-category-tech-meetups tribe-events-venue-29897 tribe-events-organizer-29896 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 5 @ 4:00 pm","endTime":"November 5 @ 7:00 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/coffee-code/2015-11-05/" class="url" rel="bookmark">Toronto Coffee & Code</a></h3></div><div id="tribe-events-event-29474" data-duration="75" data-hour="20" data-min="30" class="hentry vevent type-tribe_events post-29474 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-29471 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29474,"title":"Warrandyte WordPress Meetup","permalink":"http://wpshindig.com/event/warrandyte-wordpress-meetup/2015-11-05/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/Hacking_WMPL_2005-300x225.jpg","dateDisplay":"November 5 @ 8:30 pm - 9:45 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/Hacking_WMPL_2005-90x68.jpg","excerpt":"Come along to the new Warrandyte WordPress Meetup. Each month we host a different speaker to talk about WordPress, the hugely popular open source blogging and content management system. Speakers&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29474 tribe-clearfix tribe-events-category-wp-meetups tribe-events-venue-29471 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 5 @ 8:30 pm","endTime":"November 5 @ 9:45 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/warrandyte-wordpress-meetup/2015-11-05/" class="url" rel="bookmark">Warrandyte WordPress Meetup</a></h3></div></div><div title="2015-11-06" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-5 tribe-events-future tribe-events-has-events"><div id="tribe-events-event-29591" data-duration="120" data-hour="17" data-min="30" class="hentry vevent type-tribe_events post-29591 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-29586 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single tribe-week-event" data-tribejson='{"i18n":{"find_out_more":"Find out more u00bb","for_date":"Events for"},"eventId":29591,"title":"Startup Happy Hour","permalink":"http://wpshindig.com/event/startup-happy-hour/2015-11-06/","imageSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-12.54.07-PM-298x300.png","dateDisplay":"November 6 @ 5:30 pm - 7:30 pm","imageTooltipSrc":"http://wpshindig.com/content/uploads/2015/07/Screen-Shot-2015-07-29-at-12.54.07-PM-90x90.png","excerpt":"Startup Happy Hour! is a friendly, informal gathering of like-minded people from the Portland Startup Scene.nThere are no pitches, no nametags, and no agenda u2013 just hanging out, making new&amp;hellip;","categoryClasses":"hentry vevent type-tribe_events post-29591 tribe-clearfix tribe-events-category-tech-events tribe-events-venue-29586 tribe-events-organizer-0 tribe-dayspan1 tribe-event-overlap tribe-events-week-hourly-single","startTime":"November 6 @ 5:30 pm","endTime":"November 6 @ 7:30 pm"}'><h3 class="entry-title summary"> <a href="http://wpshindig.com/event/startup-happy-hour/2015-11-06/" class="url" rel="bookmark">Startup Happy Hour</a></h3></div></div><div title="2015-11-07" class="tribe-events-mobile-day column tribe-events-mobile-day column tribe-events-day-column-6 tribe-events-future tribe-events-has-events"></div></div></div></div></div></div>
+							
+							<div id="tribe-events-footer">
+								<h3 class="tribe-events-visuallyhidden sr-only">Calendar Month Navigation</h3>
+							
+								<ul class="tribe-events-sub-nav">
+									<li class="tribe-events-nav-previous">
+										<a data-month="2015-10" href="#" rel="prev"><span>&laquo;</span> October </a>
+									</li>
+									
+									<li class="tribe-events-nav-next">
+										<a data-month="2015-12" href="#" rel="next">December <span>&raquo;</span></a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</main>
+		</div>
+		
+	</div>
+	
+</div><!-- #page -->
+
+<script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var enlightenment_slider_args = {"selector":".custom-query-slider","controlNav":"","fadeFirstSlide":""};
+/* ]]> */
+</script>
+<script src="http://localhost/enlightenment/wp-content/themes/enlightenment/core/js/jquery.flexslider.js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var enlightenment_masonry_args = {"container":".widget_latest_photos ul","columnWidth":65};
+/* ]]> */
+</script>
+<script src="http://localhost/enlightenment/test/wp-includes/js/masonry.min.js?ver=3.1.2"></script>
+<script src="http://localhost/enlightenment/wp-content/themes/enlightenment/core/js/call.js"></script>
+<script src="js/stickyfill.min.js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var tribe_bootstrap_datepicker_strings = {"dates":{"days":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"daysShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"daysMin":["S","M","T","W","T","F","S","S"],"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthsShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"clear":"Clear","today":"Today"}};
+/* ]]> */
+</script>
+<script src="js/bootstrap-datepicker.min.js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var tribe_js_config = {"permalink_settings":"\/%postname%\/","events_post_type":"tribe_events","events_base":"http:\/\/localhost\/events\/"};
+var tribe_js_config = {"permalink_settings":"\/%postname%\/","events_post_type":"tribe_events","events_base":"http:\/\/localhost\/events\/"};
+/* ]]> */
+</script>
+<script src="js/tribe-events.min.js"></script>
+<script src="js/jquery.nanoscroller.min.js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var TribeWeek = {"ajaxurl":"http:\/\/http://localhost/\/we\/admin-ajax.php","post_type":"tribe_events"};
+/* ]]> */
+</script>
+<script src="js/tribe-events-week.min.js"></script>
+<script src="js/main.js"></script>
+<script src="http://s0.wp.com/wp-content/js/devicepx-jetpack.js?ver=201541"></script>
+<script src="http://srv.local/graceunderpressure/wp-content/plugins/jetpack/modules/tiled-gallery/tiled-gallery/tiled-gallery.js"></script>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async defer src="//platform.instagram.com/en_US/embeds.js"></script>
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.2";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+</body>
+</html>

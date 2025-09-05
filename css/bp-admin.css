@@ -1,0 +1,34 @@
+#we_social_profiles .social-profiles p {
+	display: flex;
+}
+
+#we_social_profiles .social-profiles p.ui-state-highlight {
+	height: 38px;
+	margin-left: 24px;
+	border: 1px dashed #eee;
+}
+
+#we_social_profiles .handle {
+	margin-right: 4px;
+	cursor: move;
+	padding: 7px 0;
+}
+
+#we_social_profiles .handle .dashicons {
+	-ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=1)";
+	-webkit-transform: rotate(90deg);
+	-ms-transform: rotate(90deg);
+	transform: rotate(90deg);
+}
+
+#we_social_profiles input[type="text"] {
+	width: 100%;
+}
+
+#we_social_profiles .remove-link {
+	margin-left: 4px;
+}
+
+#we_social_profiles .social-profiles p:last-child .remove-link {
+	/*display: none;*/
+}
